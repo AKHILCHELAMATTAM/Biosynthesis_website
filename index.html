@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Biosynthesie</title><link rel="icon" type="image/png" href="images/Frame.png">
+  <link rel="stylesheet" href="styles.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Optional Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">
+    <img src="images/Frame.svg" alt="Logo" class="logo-img" />
+  </div>
+
+  <button class="mobile-menu-toggle d-md-none">
+    <i class="bi bi-list"></i>
+  </button>
+
+  <div class="nav-wrapper">
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#about">Reviews</a>
+      <a href="#product">Products</a>
+      <a href="#blog">Blog</a>
+    </nav>
+  </div>
+
+  <div class="auth-links">
+  <a href="#" class="login" onclick="showMessage('Welcome, please log in!')">Log in</a>
+  <a href="#" class="signup" onclick="showMessage('Welcome, please sign up!')">Sign up Free</a>
+  </div>
+</header>
+
+<!-- <section class="hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 col-md-8 col-lg-6">
+          <div class="badge">
+            <span class="dot"></span> Top Agro Researcher's
+          </div>
+          <h1 class="display-4 mb-3">Cultivating Next-Gen Growth<br class="d-none d-md-block"/>in Agriculture</h1>
+          <p class="lead mb-4">Empowering farmers with smarter tools,<br class="d-none d-md-block"/>bigger yields, and greener solutions</p>
+          <button onclick="getStarted()" class="btn btn-primary btn-lg">Get Started →</button>
+        </div>
+      </div>
+    </div>
+</section> -->
+
+ <section class="hero" id="home">
+  <div class="badge" style="color: #262A2D;">
+    <span class="dot"></span> Top Agro Researcher's 
+  </div> 
+  <h1>Cultivating Next-Gen Growth<br/>in Agriculture</h1>
+  <p>Empowering farmers with smarter tools,<br/>bigger yields, and greener solutions</p> 
+  <button onclick="getStarted()">Get Started →</button> 
+</section>
+
+<section class="hero-image">
+    <!-- Background image is in CSS -->
+</section>
+
+<section class="top-info-section">
+  <div class="container">
+    <div class="row">
+      <div class="col-12 col-md-10 col-lg-8 mx-auto">
+        <div class="info-container">
+          <!-- Year as a Link -->
+          <a href="#" class="year-link">2025</a>
+          <!-- Text Block as a Link -->
+          <a href="#" class="quote-link">
+            <p class="fs-5">
+              At <span class="brand">BioSynthesis</span>, we're growing a greener, smarter future for agriculture. 
+              With innovative tools and sustainable solutions, we help farmers boost yields, cut waste, and protect the planet. 
+              Together, we're cultivating healthier crops, stronger communities, and a brighter tomorrow.
+            </p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="carousel-section">
+  <div class="container-fluid">
+
+    <!-- Title and CTA -->
+    <div class="row mb-3">
+      <div class="col-12 col-md-3 d-flex flex-column justify-content-between">
+        <div class="title-and-arrow">
+          <h2 class="section-title">Get <br class="d-none d-md-block"/>Started Now</h2>
+          <button class="cta-round"><i class="bi bi-arrow-up-right"></i></button>
+        </div>
+
+        <div class="carousel-nav mt-4">
+          <button class="btn btn-outline-dark" onclick="scrollCarousel('left')">
+            <i class="bi bi-chevron-left"></i>
+          </button>
+          <button class="btn btn-dark text-white" onclick="scrollCarousel('right')">
+            <i class="bi bi-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Carousel Cards -->
+      <div class="col-12 col-md-9">
+        <div id="scrollable-carousel" class="carousel-wrapper">
+            <div class="row flex-nowrap">
+              <div class="col-10 col-sm-6 col-md-4">
+                <div class="carousel-card">
+                  <img src="images/image_F.png" alt="Organic Farm">
+                  <p>Organic Farm</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="row flex-nowrap">
+              <div class="col-10 col-sm-6 col-md-4">
+                <div class="carousel-card">
+                  <img src="images/image_F1.png" alt="Organic Fertilizer">
+                  <p>Organic Fertilizer</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="row flex-nowrap">
+              <div class="col-10 col-sm-6 col-md-4">
+                <div class="carousel-card">
+                  <img src="images/image_F2.png" alt="Technology Irrigation">
+                  <p>Technology Irrigation</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="row flex-nowrap">
+              <div class="col-10 col-sm-6 col-md-4">
+                <div class="carousel-card">
+                  <img src="images/image_F3.png" alt="Agricultural Monitoring">
+                  <p>Agricultural Monitoring</p>
+                </div>
+              </div>
+            </div>
+              <!-- Add more cards if needed -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="empower-section text-white" id="blog">
+  <div class="overlay-content container">
+      <div class="row">
+        <div class="col-12 col-md-8 col-lg-6">
+          <h2 class="empower-heading display-4">Transform Your Farm.<br class="d-none d-md-block"/>Empower Your Future.</h2>
+        </div>
+
+        <div class="col-12 col-md-4 col-lg-6 text-md-end">
+          <button class="btn cta-button">
+            <i class="bi bi-arrow-up-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Scroll Arrow -->
+      <div class="scroll-down">
+        <i class="bi bi-chevron-down"></i>
+      </div>
+  </div>
+</section>
+
+
+<section class="green-growth-section py-4 py-md-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- Left: Title -->
+      <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+        <h2 class="green-growth-heading">
+          The Green Growth Hub:<br class="d-none d-md-block"/>
+          Innovation & Earthwise
+        </h2>
+      </div>
+
+      <!-- Right: Paragraph -->
+      <div class="col-12 col-lg-6">
+        <p class="green-growth-text">
+          Insights, tips, and stories from the world of sustainable farming and innovative agriculture — offering expert advice, real-world success stories, and the latest trends to help farmers embrace smarter, eco-friendly practices. From cutting-edge technology to time-tested solutions, we’re here to inspire and guide you on the journey toward a more sustainable, productive future.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="feature-cards-section py-4 py-md-5" id="product">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="feature-card h-100">
+          <img src="images/Rectangle3.png" alt="Farming Precision" class="img-fluid rounded mb-3">
+          <h5 class="feature-title">Farming Precision</h5>
+          <p class="feature-text">
+            Optimize your fields, reduce waste, and boost yields with smart, precise farming solutions.
+          </p>
+          <a href="#" class="read-more mt-auto">
+            Read more <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="feature-card h-100">
+          <img src="images/Rectangle5.png" alt="Crop Surveillance" class="img-fluid rounded mb-3">
+          <h5 class="feature-title">Crop Surveillance</h5>
+          <p class="feature-text">
+            Monitor crop health in real-time with smart tools that detect issues early and protect your yield.
+          </p>
+          <a href="#" class="read-more mt-auto">
+            Read more <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="feature-card h-100">
+          <img src="images/Rectangle4.png" alt="Automated Farming" class="img-fluid rounded mb-3">
+          <h5 class="feature-title">Automated Farming</h5>
+          <p class="feature-text">
+            Streamline your farm operations with smart automation for faster, easier, and more efficient growth.
+          </p>
+          <a href="#" class="read-more mt-auto">
+            Read more <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="contact-split-section py-4 py-md-5" id="about">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-10">
+
+        <!-- Equal-width wrapper -->
+        <div class="d-flex flex-column flex-lg-row rounded-4 overflow-hidden contact-box equal-box">
+
+          <!-- Left: Form (50%) -->
+          <div class="form-col p-3 p-md-4 p-lg-5 bg-light w-100">
+            <h2 class="contact-heading mb-3">We’d love to help</h2>
+            <p class="contact-description mb-4">
+              Streamline your farm operations with smart automation for faster, easier, and more efficient growth.
+            </p>
+
+            <form>
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label class="form-label">First Name</label>
+                  <input type="text" class="form-control rounded-pill">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Last Name</label>
+                  <input type="text" class="form-control rounded-pill">
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Email</label>
+                  <input type="email" class="form-control rounded-pill">
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Message</label>
+                  <textarea class="form-control rounded-4" rows="4"></textarea>
+                </div>
+                <div class="col-12">
+                  <button class="btn btn-dark w-100 py-2 rounded-pill">Send</button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right: Image Column (50%) -->
+          <div class="image-col d-none d-lg-block w-100">
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<footer class="footer-section text-white pt-4 pt-md-5 pb-4">
+  <div class="container">
+    <div class="row gy-4">
+      <!-- Left Branding Column -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="footer-brand mb-3 d-flex align-items-center justify-content-center justify-content-md-start">
+          <img src="images/Frame.png" alt="Logo" class="me-2" height="40">
+          <!-- <h3 class="mb-0">BioSynthesis</h3> -->
+        </div>
+        <p class="footer-description text-center text-md-start">
+          Monitor crop health in real-time with smart tools that detect issues early and protect your yield.
+        </p>
+
+        <div class="social-icons mt-4 d-flex gap-3 justify-content-center justify-content-md-start">
+          <a href="#" class="social-link">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a href="#" class="social-link">
+            <i class="bi bi-twitter-x"></i>
+          </a>
+          <a href="#" class="social-link">
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a href="#" class="social-link">
+            <i class="bi bi-facebook"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Footer Links Columns -->
+      <div class="col-6 col-md-3 col-lg-2">
+        <h6 class="footer-title mb-3">Company</h6>
+        <ul class="footer-links list-unstyled">
+          <li class="mb-2"><a href="#" class="text-decoration-none">Features</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none">Pricing</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none">About Us</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none">Product</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <h6 class="footer-title mb-3">Resource</h6>
+        <ul class="footer-links list-unstyled">
+          <li class="mb-2"><a href="#" class="text-decoration-none">Blog</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none">Customer Stories</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none">Info</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none">Privacy Policy</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none">Payments</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <h6 class="footer-title mb-3">Career</h6>
+        <ul class="footer-links list-unstyled">
+          <li class="mb-2"><a href="#" class="text-decoration-none">Jobs</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none">Hiring</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none">News</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none">Tips & Tricks</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <h6 class="footer-title mb-3">Help</h6>
+        <ul class="footer-links list-unstyled">
+          <li class="mb-2"><a href="#" class="text-decoration-none">FAQ</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none">Help Center</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none">Support</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Copyright Bar -->
+    <div class="row mt-5 pt-4 border-top">
+      <div class="col-md-6 text-center text-md-start">
+        <p class="mb-0">&copy; 2025 BioSynthesis. All rights reserved.</p>
+      </div>
+      <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+        <p class="mb-0">REEP TO GROW</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
